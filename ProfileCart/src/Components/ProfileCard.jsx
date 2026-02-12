@@ -28,7 +28,7 @@ const ProfileCard = () => {
         <p><strong>Cidade:</strong> {dados.cidade}</p>
         <p><strong>E-mail:</strong> {dados.email}</p>
 
-        <p>Daqui 5 ano você terá {dados.idade + 5} anos</p>
+        <p>Daqui 5 anos você terá {dados.idade + 5} anos</p>
 
 
     <h3>Habilidades</h3>
